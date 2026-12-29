@@ -1,0 +1,714 @@
+{
+  "Andhra Pradesh": {
+    "region": "Andhra Pradesh",
+    "sources": {
+      "government_schools.csv": "5ad99a21345f27b819a0768d4aeeb3bf4188f98b3ea8d12701d1bc137533a513",
+      "ap_districts.csv": "4aaec0718ab6fdce70436510a01e39a4c67e3dcf7790985437d8a8e50358ee99"
+    },
+    "history": [
+      {
+        "region": "Andhra Pradesh",
+        "year": "2015-16",
+        "schools": 44907,
+        "girls": 2136951,
+        "boys": 1982041,
+        "enrollment": 4118992,
+        "school_page": 1,
+        "enrollment_page": 3,
+        "learners_per_school": 91.722715834948,
+        "growth": null,
+        "school_growth": null,
+        "enrollment_index": 100.0,
+        "school_index": 100.0
+      },
+      {
+        "region": "Andhra Pradesh",
+        "year": "2016-17",
+        "schools": 44700,
+        "girls": 1932478,
+        "boys": 1826123,
+        "enrollment": 3758601,
+        "school_page": 1,
+        "enrollment_page": 3,
+        "learners_per_school": 84.085033557047,
+        "growth": -0.087494950221,
+        "school_growth": -0.004609526354,
+        "enrollment_index": 91.250504977917,
+        "school_index": 99.539047364553
+      },
+      {
+        "region": "Andhra Pradesh",
+        "year": "2017-18",
+        "schools": 44896,
+        "girls": 2011315,
+        "boys": 1901396,
+        "enrollment": 3912711,
+        "school_page": 1,
+        "enrollment_page": 4,
+        "learners_per_school": 87.150547933001,
+        "growth": 0.041001957909,
+        "school_growth": 0.004384787472,
+        "enrollment_index": 94.991954342227,
+        "school_index": 99.975504932416
+      },
+      {
+        "region": "Andhra Pradesh",
+        "year": "2018-19",
+        "schools": 45013,
+        "girls": 2006188,
+        "boys": 1890855,
+        "enrollment": 3897043,
+        "school_page": 1,
+        "enrollment_page": 4,
+        "learners_per_school": 86.575944727079,
+        "growth": -0.004004384684,
+        "school_growth": 0.002606022808,
+        "enrollment_index": 94.611570015188,
+        "school_index": 100.236043378538
+      },
+      {
+        "region": "Andhra Pradesh",
+        "year": "2019-20",
+        "schools": 45115,
+        "girls": 2086633,
+        "boys": 1955902,
+        "enrollment": 4042535,
+        "school_page": 1,
+        "enrollment_page": 5,
+        "learners_per_school": 89.605120248254,
+        "growth": 0.037333947816,
+        "school_growth": 0.002266012041,
+        "enrollment_index": 98.143793432956,
+        "school_index": 100.463179459772
+      },
+      {
+        "region": "Andhra Pradesh",
+        "year": "2020-21",
+        "schools": 45145,
+        "girls": 2334571,
+        "boys": 2292637,
+        "enrollment": 4627208,
+        "school_page": 2,
+        "enrollment_page": 5,
+        "learners_per_school": 102.496577694097,
+        "growth": 0.144630287678,
+        "school_growth": 0.000664967306,
+        "enrollment_index": 112.338358511014,
+        "school_index": 100.529984189547
+      },
+      {
+        "region": "Andhra Pradesh",
+        "year": "2021-22",
+        "schools": 45137,
+        "girls": 2360547,
+        "boys": 2335660,
+        "enrollment": 4696207,
+        "school_page": 2,
+        "enrollment_page": 6,
+        "learners_per_school": 104.043401200789,
+        "growth": 0.014911583832,
+        "school_growth": -0.000177206778,
+        "enrollment_index": 114.013501361498,
+        "school_index": 100.512169594941
+      },
+      {
+        "region": "Andhra Pradesh",
+        "year": "2022-23",
+        "schools": 45167,
+        "girls": 2193224,
+        "boys": 2062789,
+        "enrollment": 4256013,
+        "school_page": 2,
+        "enrollment_page": 6,
+        "learners_per_school": 94.228374698342,
+        "growth": -0.093733943159,
+        "school_growth": 0.000664643197,
+        "enrollment_index": 103.326566305543,
+        "school_index": 100.578974324716
+      },
+      {
+        "region": "Andhra Pradesh",
+        "year": "2023-24",
+        "schools": 45000,
+        "girls": 2110905,
+        "boys": 1939211,
+        "enrollment": 4050116,
+        "school_page": 2,
+        "enrollment_page": 7,
+        "learners_per_school": 90.002577777778,
+        "growth": -0.04837790674,
+        "school_growth": -0.003697389687,
+        "enrollment_index": 98.327843317006,
+        "school_index": 100.207094662302
+      },
+      {
+        "region": "Andhra Pradesh",
+        "year": "2024-25",
+        "schools": 44886,
+        "girls": 1937470,
+        "boys": 1705613,
+        "enrollment": 3643083,
+        "school_page": 2,
+        "enrollment_page": 7,
+        "learners_per_school": 81.163012966181,
+        "growth": -0.100499096816,
+        "school_growth": -0.002533333333,
+        "enrollment_index": 88.445983871782,
+        "school_index": 99.953236689158
+      }
+    ],
+    "selected": "Last value",
+    "scores": [
+      {
+        "model": "Last value",
+        "mae": 289051.0,
+        "rmse": 347544.42399181146,
+        "smape": 0.06684956091526029,
+        "holdout_prediction": 4050116.0,
+        "holdout_error": 407033.0
+      },
+      {
+        "model": "Three-year mean",
+        "mae": 409160.7333333334,
+        "rmse": 450843.90208859066,
+        "smape": 0.09518917168208044,
+        "holdout_prediction": 4334112.0,
+        "holdout_error": 691029.0
+      },
+      {
+        "model": "Linear trend",
+        "mae": 436086.20999999996,
+        "rmse": 464397.8062432484,
+        "smape": 0.10110775477617406,
+        "holdout_prediction": 4443871.416666667,
+        "holdout_error": 800788.416666667
+      },
+      {
+        "model": "Exponential smoothing",
+        "mae": 349219.1703125,
+        "rmse": 390304.4543565845,
+        "smape": 0.08099410043108515,
+        "holdout_prediction": 4213848.04296875,
+        "holdout_error": 570765.04296875
+      }
+    ],
+    "validation": [
+      {
+        "year": "2019-20",
+        "actual": 4042535,
+        "Last value": 3897043.0,
+        "Three-year mean": 3856118.3333333335,
+        "Linear trend": 3793902.5,
+        "Exponential smoothing": 3911398.375
+      },
+      {
+        "year": "2020-21",
+        "actual": 4627208,
+        "Last value": 4042535.0,
+        "Three-year mean": 3950763.0,
+        "Linear trend": 3941634.8,
+        "Exponential smoothing": 3976966.6875
+      },
+      {
+        "year": "2021-22",
+        "actual": 4696207,
+        "Last value": 4627208.0,
+        "Three-year mean": 4188928.6666666665,
+        "Linear trend": 4397236.4,
+        "Exponential smoothing": 4302087.34375
+      },
+      {
+        "year": "2022-23",
+        "actual": 4256013,
+        "Last value": 4696207.0,
+        "Three-year mean": 4455316.666666667,
+        "Linear trend": 4664568.571428571,
+        "Exponential smoothing": 4499147.171875
+      },
+      {
+        "year": "2023-24",
+        "actual": 4050116,
+        "Last value": 4256013.0,
+        "Three-year mean": 4526476.0,
+        "Linear trend": 4588815.178571429,
+        "Exponential smoothing": 4377580.0859375
+      }
+    ],
+    "projections": {
+      "Last value": [
+        3643083.0,
+        3643083.0,
+        3643083.0
+      ],
+      "Three-year mean": [
+        3983070.6666666665,
+        3983070.6666666665,
+        3983070.6666666665
+      ],
+      "Linear trend": [
+        4182120.8666666667,
+        4197006.315151515,
+        4211891.763636364
+      ],
+      "Exponential smoothing": [
+        3928465.521484375,
+        3928465.521484375,
+        3928465.521484375
+      ]
+    },
+    "future": [
+      "2025-26",
+      "2026-27",
+      "2027-28"
+    ],
+    "holdout_actual": 3643083,
+    "districts": [
+      {
+        "district": "Anakapalli",
+        "2023-24": 129497,
+        "2024-25": 114332,
+        "change": -15165,
+        "growth": -0.117106960007
+      },
+      {
+        "district": "Anantapur",
+        "2023-24": 225369,
+        "2024-25": 210844,
+        "change": -14525,
+        "growth": -0.064449857789
+      },
+      {
+        "district": "Annamayya",
+        "2023-24": 161993,
+        "2024-25": 146444,
+        "change": -15549,
+        "growth": -0.095985629009
+      },
+      {
+        "district": "Asr",
+        "2023-24": 178317,
+        "2024-25": 174294,
+        "change": -4023,
+        "growth": -0.022560944834
+      },
+      {
+        "district": "Bapatla",
+        "2023-24": 102445,
+        "2024-25": 88393,
+        "change": -14052,
+        "growth": -0.137166284348
+      },
+      {
+        "district": "Chittoor",
+        "2023-24": 173480,
+        "2024-25": 158164,
+        "change": -15316,
+        "growth": -0.088286834217
+      },
+      {
+        "district": "East Godavari",
+        "2023-24": 124082,
+        "2024-25": 105471,
+        "change": -18611,
+        "growth": -0.149989523057
+      },
+      {
+        "district": "Eluru",
+        "2023-24": 151705,
+        "2024-25": 131334,
+        "change": -20371,
+        "growth": -0.134280346726
+      },
+      {
+        "district": "Guntur",
+        "2023-24": 100626,
+        "2024-25": 88317,
+        "change": -12309,
+        "growth": -0.122324250194
+      },
+      {
+        "district": "Kadapa",
+        "2023-24": 151067,
+        "2024-25": 137811,
+        "change": -13256,
+        "growth": -0.087749144419
+      },
+      {
+        "district": "Kakinada",
+        "2023-24": 159320,
+        "2024-25": 141724,
+        "change": -17596,
+        "growth": -0.110444388652
+      },
+      {
+        "district": "Konaseema",
+        "2023-24": 112704,
+        "2024-25": 101048,
+        "change": -11656,
+        "growth": -0.103421351505
+      },
+      {
+        "district": "Krishna",
+        "2023-24": 105630,
+        "2024-25": 93144,
+        "change": -12486,
+        "growth": -0.118205055382
+      },
+      {
+        "district": "Kurnool",
+        "2023-24": 308304,
+        "2024-25": 272268,
+        "change": -36036,
+        "growth": -0.116884633349
+      },
+      {
+        "district": "Manyam",
+        "2023-24": 105323,
+        "2024-25": 99014,
+        "change": -6309,
+        "growth": -0.059901446028
+      },
+      {
+        "district": "Nandyal",
+        "2023-24": 169123,
+        "2024-25": 150064,
+        "change": -19059,
+        "growth": -0.11269312867
+      },
+      {
+        "district": "Nellore",
+        "2023-24": 196920,
+        "2024-25": 173453,
+        "change": -23467,
+        "growth": -0.11917022141
+      },
+      {
+        "district": "Ntr",
+        "2023-24": 107959,
+        "2024-25": 96682,
+        "change": -11277,
+        "growth": -0.104456321381
+      },
+      {
+        "district": "Palnadu",
+        "2023-24": 168094,
+        "2024-25": 148017,
+        "change": -20077,
+        "growth": -0.119439123348
+      },
+      {
+        "district": "Prakasam",
+        "2023-24": 208210,
+        "2024-25": 185972,
+        "change": -22238,
+        "growth": -0.106805628932
+      },
+      {
+        "district": "Sri Satyasai",
+        "2023-24": 161611,
+        "2024-25": 151103,
+        "change": -10508,
+        "growth": -0.065020326587
+      },
+      {
+        "district": "Srikakulam",
+        "2023-24": 209904,
+        "2024-25": 190354,
+        "change": -19550,
+        "growth": -0.093137815382
+      },
+      {
+        "district": "Tirupati",
+        "2023-24": 172760,
+        "2024-25": 156300,
+        "change": -16460,
+        "growth": -0.095276684418
+      },
+      {
+        "district": "Visakhapatnam",
+        "2023-24": 101350,
+        "2024-25": 91835,
+        "change": -9515,
+        "growth": -0.093882585101
+      },
+      {
+        "district": "Vizianagaram",
+        "2023-24": 152035,
+        "2024-25": 136423,
+        "change": -15612,
+        "growth": -0.10268688131
+      },
+      {
+        "district": "West Godavari",
+        "2023-24": 112288,
+        "2024-25": 100278,
+        "change": -12010,
+        "growth": -0.106957110288
+      }
+    ]
+  },
+  "India": {
+    "region": "India",
+    "sources": {
+      "government_schools.csv": "5ad99a21345f27b819a0768d4aeeb3bf4188f98b3ea8d12701d1bc137533a513",
+      "ap_districts.csv": "4aaec0718ab6fdce70436510a01e39a4c67e3dcf7790985437d8a8e50358ee99"
+    },
+    "history": [
+      {
+        "region": "India",
+        "year": "2015-16",
+        "schools": 1104796,
+        "girls": 73872792,
+        "boys": 71737456,
+        "enrollment": 145610248,
+        "school_page": 1,
+        "enrollment_page": 3,
+        "learners_per_school": 131.798312086575,
+        "growth": null,
+        "school_growth": null,
+        "enrollment_index": 100.0,
+        "school_index": 100.0
+      },
+      {
+        "region": "India",
+        "year": "2016-17",
+        "schools": 1101371,
+        "girls": 70618018,
+        "boys": 68456977,
+        "enrollment": 139074995,
+        "school_page": 1,
+        "enrollment_page": 3,
+        "learners_per_school": 126.274429778885,
+        "growth": -0.044881820406,
+        "school_growth": -0.003100119841,
+        "enrollment_index": 95.511817959406,
+        "school_index": 99.689988015887
+      },
+      {
+        "region": "India",
+        "year": "2017-18",
+        "schools": 1094543,
+        "girls": 68380744,
+        "boys": 65769269,
+        "enrollment": 134150013,
+        "school_page": 1,
+        "enrollment_page": 4,
+        "learners_per_school": 122.562579085518,
+        "growth": -0.035412419033,
+        "school_growth": -0.006199545839,
+        "enrollment_index": 92.129513439191,
+        "school_index": 99.071955365515
+      },
+      {
+        "region": "India",
+        "year": "2018-19",
+        "schools": 1083747,
+        "girls": 67051631,
+        "boys": 64061803,
+        "enrollment": 131113434,
+        "school_page": 1,
+        "enrollment_page": 4,
+        "learners_per_school": 120.981588876371,
+        "growth": -0.022635696651,
+        "school_growth": -0.009863477269,
+        "enrollment_index": 90.044097720375,
+        "school_index": 98.094761385812
+      },
+      {
+        "region": "India",
+        "year": "2019-20",
+        "schools": 1032570,
+        "girls": 67178561,
+        "boys": 63753073,
+        "enrollment": 130931634,
+        "school_page": 1,
+        "enrollment_page": 5,
+        "learners_per_school": 126.801702548011,
+        "growth": -0.001386585603,
+        "school_growth": -0.047222276048,
+        "enrollment_index": 89.919243870802,
+        "school_index": 93.462503484806
+      },
+      {
+        "region": "India",
+        "year": "2020-21",
+        "schools": 1032049,
+        "girls": 68596389,
+        "boys": 66308171,
+        "enrollment": 134904560,
+        "school_page": 2,
+        "enrollment_page": 5,
+        "learners_per_school": 130.715266426303,
+        "growth": 0.030343514998,
+        "school_growth": -0.000504566276,
+        "enrollment_index": 92.647709795811,
+        "school_index": 93.415345457442
+      },
+      {
+        "region": "India",
+        "year": "2021-22",
+        "schools": 1022386,
+        "girls": 72062066,
+        "boys": 71178414,
+        "enrollment": 143240480,
+        "school_page": 2,
+        "enrollment_page": 6,
+        "learners_per_school": 140.104109406819,
+        "growth": 0.061791239673,
+        "school_growth": -0.009362927535,
+        "enrollment_index": 98.372526636999,
+        "school_index": 92.540704347228
+      },
+      {
+        "region": "India",
+        "year": "2022-23",
+        "schools": 1016010,
+        "girls": 68908978,
+        "boys": 67295939,
+        "enrollment": 136204917,
+        "school_page": 2,
+        "enrollment_page": 6,
+        "learners_per_school": 134.05863820238,
+        "growth": -0.049117142026,
+        "school_growth": -0.006236392126,
+        "enrollment_index": 93.540749274735,
+        "school_index": 91.963584227314
+      },
+      {
+        "region": "India",
+        "year": "2023-24",
+        "schools": 1017660,
+        "girls": 64952574,
+        "boys": 62537625,
+        "enrollment": 127490199,
+        "school_page": 2,
+        "enrollment_page": 7,
+        "learners_per_school": 125.277793172572,
+        "growth": -0.063982403807,
+        "school_growth": 0.001623999764,
+        "enrollment_index": 87.555787282225,
+        "school_index": 92.112933066376
+      },
+      {
+        "region": "India",
+        "year": "2024-25",
+        "schools": 1013322,
+        "girls": 62488473,
+        "boys": 59101438,
+        "enrollment": 121589911,
+        "school_page": 2,
+        "enrollment_page": 7,
+        "learners_per_school": 119.99138575892,
+        "growth": -0.046280326223,
+        "school_growth": -0.004262720358,
+        "enrollment_index": 83.503676884061,
+        "school_index": 91.720281391316
+      }
+    ],
+    "selected": "Exponential smoothing",
+    "scores": [
+      {
+        "model": "Last value",
+        "mae": 5648185.4,
+        "rmse": 6492306.385782621,
+        "smape": 0.0415335272029308,
+        "holdout_prediction": 127490199.0,
+        "holdout_error": 5900288.0
+      },
+      {
+        "model": "Three-year mean",
+        "mae": 5678348.9333333345,
+        "rmse": 7143479.502759102,
+        "smape": 0.042133483491288884,
+        "holdout_prediction": 135645198.66666666,
+        "holdout_error": 14055287.666666657
+      },
+      {
+        "model": "Linear trend",
+        "mae": 7966078.217619034,
+        "rmse": 9162818.13470865,
+        "smape": 0.0602385864851559,
+        "holdout_prediction": 130931300.27777776,
+        "holdout_error": 9341389.277777761
+      },
+      {
+        "model": "Exponential smoothing",
+        "mae": 5492287.9921875,
+        "rmse": 6477099.6848176485,
+        "smape": 0.04066972763654224,
+        "holdout_prediction": 132433283.42578125,
+        "holdout_error": 10843372.42578125
+      }
+    ],
+    "validation": [
+      {
+        "year": "2019-20",
+        "actual": 130931634,
+        "Last value": 131113434.0,
+        "Three-year mean": 134779480.66666666,
+        "Linear trend": 125383316.5,
+        "Exponential smoothing": 134679875.625
+      },
+      {
+        "year": "2020-21",
+        "actual": 134904560,
+        "Last value": 130931634.0,
+        "Three-year mean": 132065027.0,
+        "Linear trend": 124980428.10000002,
+        "Exponential smoothing": 132805754.8125
+      },
+      {
+        "year": "2021-22",
+        "actual": 143240480,
+        "Last value": 134904560.0,
+        "Three-year mean": 132316542.66666667,
+        "Linear trend": 127864637.13333334,
+        "Exponential smoothing": 133855157.40625
+      },
+      {
+        "year": "2022-23",
+        "actual": 136204917,
+        "Last value": 143240480.0,
+        "Three-year mean": 136358891.33333334,
+        "Linear trend": 134336687.2857143,
+        "Exponential smoothing": 138547818.703125
+      },
+      {
+        "year": "2023-24",
+        "actual": 127490199,
+        "Last value": 136204917.0,
+        "Three-year mean": 138116652.33333334,
+        "Linear trend": 134604068.10714284,
+        "Exponential smoothing": 137376367.8515625
+      }
+    ],
+    "projections": {
+      "Last value": [
+        121589911.0,
+        121589911.0,
+        121589911.0
+      ],
+      "Three-year mean": [
+        128428342.33333333,
+        128428342.33333333,
+        128428342.33333333
+      ],
+      "Linear trend": [
+        126209438.4,
+        124714601.9090909,
+        123219765.41818182
+      ],
+      "Exponential smoothing": [
+        127011597.21289062,
+        127011597.21289062,
+        127011597.21289062
+      ]
+    },
+    "future": [
+      "2025-26",
+      "2026-27",
+      "2027-28"
+    ],
+    "holdout_actual": 121589911
+  }
+}
