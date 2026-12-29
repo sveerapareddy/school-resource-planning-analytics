@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How far does the budget go? · Sravani Veerapareddy</title>
+<style>
+*{box-sizing:border-box}
+:root{--a:#086354;--p:#e6f2ef;--ink:#142b3e;--soft:#536273;--line:#d6dfdd;--page:#fafaf7}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main,header,footer{width:min(1120px,92%);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding:20px 0}header b{display:flex;align-items:center;gap:12px;font-size:18px;letter-spacing:-.4px}
+header b:before{content:"";display:block;width:21px;height:22px;border-left:8px solid var(--a);border-right:8px solid #d58932;background:#253f52;transform:skewY(-15deg);border-radius:2px}
+a{color:var(--a);text-underline-offset:3px;font-weight:620}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap;font-size:14px}
+nav a{text-decoration:none}a:hover{text-decoration:underline}
+.primary,button{color:white;background:var(--a);border:0;border-radius:8px;padding:11px 17px;cursor:pointer;font-weight:650}
+button:hover,.primary:hover{filter:brightness(.9)}
+button,input,select{font:inherit;accent-color:var(--a)}input[type=range],select{width:100%;margin:7px 0 13px;display:block;min-height:34px}
+select{border:1px solid #98aba5;min-height:45px;padding:8px;border-radius:6px;background:white;color:var(--ink)}
+:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:550;line-height:1.12;letter-spacing:-.035em}
+h1{font-size:clamp(34px,5vw,58px);margin:9px 0 12px}h2{font-size:27px;margin:0 0 14px}
+p{margin:6px 0 16px}small,footer{font-size:14px;color:var(--soft)}
+.tag{font-size:12px;letter-spacing:1.8px;text-transform:uppercase;font-weight:720;color:var(--a);margin:34px 0 0}
+.lead{font-size:18px;max-width:810px;color:var(--soft);margin-bottom:24px}
+.panel{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(305px,1fr);border:1px solid var(--line);background:white;border-radius:16px;overflow:hidden;margin:24px 0}
+.panel>div{padding:clamp(18px,3vw,32px);min-width:0}.visual{background:var(--p)}
+label{font-size:15px;font-weight:630;display:block}output{float:right;color:var(--a);font-weight:700;font-variant-numeric:tabular-nums}
+.stats{background:var(--ink);color:white;padding:20px 24px;display:flex;align-items:stretch;justify-content:space-between;border-radius:12px;gap:20px;margin:14px 0 18px}
+.stats span{flex:1;line-height:1.3;font-size:14px}.stats strong{display:block;font-size:clamp(23px,3vw,32px);letter-spacing:-.6px;font-weight:660;margin-top:5px;font-variant-numeric:tabular-nums}
+.note{padding:15px 17px;background:var(--p);border-left:4px solid var(--a);font-size:15px}
+svg{display:block;width:100%;height:auto}footer{margin-top:36px;padding:20px 0 32px;border-top:1px solid var(--line)}
+@media(max-width:790px){.panel{grid-template-columns:1fr}header,nav{gap:12px}.tag{margin-top:24px}.stats{gap:14px;padding:16px;flex-wrap:wrap}header b{font-size:16px}.lead{font-size:16px}nav{font-size:13px}.primary{padding:9px 12px}.stats span{min-width:95px}}
+@media print{nav,input,button{display:none}.panel{break-inside:avoid}.stats{color:black;border:1px solid}}
+</style>
+</head>
+<body>
+<header><b>School planning</b><nav><a href="https://github.com/sveerapareddy/school-resource-planning-analytics">Source code</a><a href="https://github.com/sveerapareddy/school-resource-planning-analytics/blob/main/https://github.com/sveerapareddy/school-resource-planning-analyticsRT.md">Report</a><a class="primary" href="https://sravani-school-planning.streamlit.app/">Open full app ↗</a></nav></header>
+<main>
+<p class="tag">05  /  Andhra Pradesh  ·  Scenario explorer</p>
+<h1>How far does the budget go?</h1>
+<p class="lead">Compare three possible enrollment paths for a hypothetical group of 1,000 learners. All costs and starting capacities are illustrative.</p>
+
+<div class="panel"><div class="visual">
+<h2>Seats covered in 2027–28</h2><p>Each bar ends at projected demand. The dark section shows places the package can fund.</p>
+<div id="plot" aria-live="polite"></div>
+<div class="row"><small>■ Funded places</small><small>□ Remaining demand</small></div>
+</div><div>
+<h2>Set the budget</h2>
+<label for="money">Available funds <output id="moneyShow"></output></label>
+<input type="range" min="0" max="100" value="45" step="1" id="money">
+<label for="spread">Annual variation <output id="spreadShow"></output></label>
+<input type="range" min="1" max="10" step="1" id="spread" value="3">
+<label for="case">Inspect a scenario</label>
+<select id="case"><option>Conservative</option><option selected>Expected</option><option>High growth</option></select>
+<div class="stats" aria-live="polite"><span>Full package<strong id="cost"></strong></span><span>Unfunded places<strong id="miss"></strong></span></div>
+<p class="note" id="explain"></p>
+<button type="button" id="reset">Restore assumptions</button></div></div>
+<h2>Where the numbers come from</h2>
+<p>The last observed value had the smallest average absolute error in rolling validation for Andhra Pradesh. Its flat projection keeps our example cohort at 1,000. The other paths compound a chosen annual change over three years. These are scenarios, not confidence bounds.</p>
+<p>Each classroom holds 35 places and each teaching post covers 30. Start with 25 classrooms and 27 posts. Add ₹1.8 lakh per new classroom and ₹4.8 lakh per additional teaching post. Count ₹1,000 per learner for five books and one kit. Find the largest whole cohort that fits the budget.</p>
+<small>See the <a href="https://github.com/sveerapareddy/school-resource-planning-analytics/blob/main/DATA.md">source tables</a> for the official historical figures. These hypothetical costs do not represent government rates.</small>
+<script>
+const e=id=>document.getElementById(id),rupees=n=>'₹'+(n/100000).toFixed(2)+' L';
+const cost=n=>1000*n+180000*Math.max(0,Math.ceil(n/35)-25)+480000*Math.max(0,Math.ceil(n/30)-27);
+function update(){
+ const limit=+e('money').value*100000,r=+e('spread').value;
+ e('moneyShow').textContent='₹'+limit/1e5+' lakh';e('spreadShow').textContent='±'+r+'%';
+ const rows=[-1,0,1].map(sign=>{const n=Math.round(1000*Math.pow((100+sign*r)/100,3));let m=n;while(cost(m)>limit)m--;return {n,m}});
+ const max=rows[2].n,bar=e('plot');bar.replaceChildren();
+ for(let [i,row] of rows.entries()){
+  const {m,n}=row,caption=document.createElement('p');caption.style.margin='24px 0 7px';caption.className='row';
+  const label=document.createElement('b');label.textContent=e('case').options[i].text;caption.append(label,m+' / '+n);
+  const outer=document.createElement('div'),inner=document.createElement('div');
+  outer.style.cssText='height:30px;margin-bottom:25px;background:#bfd8cc;border-radius:4px;overflow:hidden;width:'+100*n/max+'%';
+  inner.style.cssText='height:100%;background:'+(i===e('case').selectedIndex?'#086354':'#25435c')+';width:'+100*m/n+'%';
+  outer.append(inner);bar.append(caption,outer);
+ }
+ const {m,n}=rows[e('case').selectedIndex];e('cost').textContent=rupees(cost(n));e('miss').textContent=n-m;
+ e('explain').textContent='Covering '+m+' places costs '+rupees(cost(m))+'. '+(m<n?'The next place takes total cost to '+rupees(cost(m+1))+'.':'The budget covers all projected places.');
+}
+for(const id of ['money','spread','case'])e(id).oninput=update;
+e('reset').onclick=()=>{e('money').value=45;e('spread').value=3;e('case').selectedIndex=1;update()};update();
+</script>
+</main>
+<footer><span>Independent education project by <a href="https://github.com/sveerapareddy">Sravani Veerapareddy</a> · Developed with AI assistance</span><a href="https://github.com/sveerapareddy/school-resource-planning-analytics/blob/main/INTERVIEW.md">Project walkthrough</a></footer>
+</body></html>
