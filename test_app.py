@@ -34,7 +34,9 @@ class Dashboard(unittest.TestCase):
         self.check_view("5,492,288")
         self.navigate("Methods")
         self.check_view("approved unit prices", charts=0)
-        self.assertEqual(self.app.get("download_button")[0].proto.label, "Download regional analysis")
+        self.assertEqual(self.app.get("download_button")[0].proto.label, "Download regional analysis · India")
+        self.app.selectbox(key="region").select("Andhra Pradesh").run()
+        self.assertEqual(self.app.get("download_button")[0].proto.label, "Download regional analysis · Andhra Pradesh")
 
     def test_budget_settings_survive_navigation(self):
         self.navigate("Budget")

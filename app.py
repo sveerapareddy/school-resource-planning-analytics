@@ -240,7 +240,10 @@ def methods(series):
          "Do not use this demonstration to make staffing or student eligibility decisions.")
     st.markdown(f"[Executive report]({REPO}/blob/main/REPORT.md) · [Source audit]({REPO}/blob/main/DATA.md) · "
                 f"[Notebook]({REPO}/blob/main/Study.ipynb)")
-    st.download_button("Download regional analysis",json.dumps(series,indent=2),"regional-analysis.json","application/json")
+    region = series["region"]
+    filename = region.lower().replace(" ", "-") + "-analysis.json"
+    st.download_button(f"Download regional analysis · {region}", json.dumps(series, indent=2),
+                       filename, "application/json", key=f"analysis_{region}", on_click="ignore")
 
 
 logo = b64encode(b"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 34">

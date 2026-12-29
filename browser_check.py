@@ -72,14 +72,18 @@ def check(page, mobile):
     charts(page)
     snapshot(page, "budget")
     click(page, "High growth")
-    visible(page, "Download planning brief")
+    visible(page, "High growth · The model can cover")
     assert "Andhra Pradesh" in download(page, "Download planning brief")
     click(page, "Methods")
     visible(page, "What the numbers represent")
-    select(page, 0, "India")
-    visible(page, "Download regional analysis")
-    report = json.loads(download(page, "Download regional analysis"))
-    assert report["region"] == "India" and len(report["history"]) == 10
+    for region, total in [("Andhra Pradesh", 3643083), ("India", 121589911)]:
+        if region == "India":
+            select(page, 0, region)
+        label = f"Download regional analysis · {region}"
+        visible(page, label)
+        report = json.loads(download(page, label))
+        assert report["region"] == region and len(report["history"]) == 10
+        assert report["history"][-1]["enrollment"] == total
 
 
 if __name__ == "__main__":
